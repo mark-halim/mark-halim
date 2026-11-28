@@ -23,18 +23,18 @@ AI & Data Analysis undergraduate at Alexandria National University. I build full
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Jasad](https://github.com/markhalim641-sys/jasad)** | Church service management platform: role-based access, weekly preparation uploads, attendance tracking, warehouse inventory and an AI assistant. 134 automated tests. | React, TypeScript, Express, MongoDB, Gemini API |
-| **[Gym Portal](https://github.com/markhalim641-sys/BEGORY678876)** | Member portal with workout tracking and an admin dashboard. | Node.js, Express, MongoDB |
+| **[Jasad](https://github.com/mark-halim/jasad)** | Church service management platform: role-based access, weekly preparation uploads, attendance tracking, warehouse inventory and an AI assistant. 134 automated tests. | React, TypeScript, Express, MongoDB, Gemini API |
+| **[Gym Portal](https://github.com/mark-halim/BEGORY678876)** | Member portal with workout tracking and an admin dashboard. | Node.js, Express, MongoDB |
 
 ## GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=markhalim641-sys&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=markhalim641-sys&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mark-halim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark-halim&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=markhalim641-sys&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mark-halim&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Contact
