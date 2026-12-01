@@ -28,19 +28,8 @@ AI & Data Analysis undergraduate at Alexandria National University. I build full
 
 ## Certifications
 
-- [AWS Academy Graduate - Cloud Architecting](https://www.credly.com/badges/8ec40407-e4b1-4f99-b2fa-8b72373e97d8/public_url) — Amazon Web Services, 2026
-- [AWS Academy Graduate - Cloud Foundations](https://www.credly.com/badges/1a7bd4fd-38a9-4cb8-9e81-7621caa37b2b/public_url) — Amazon Web Services, 2026
-
-## GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mark-halim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark-halim&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=mark-halim&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+- [AWS Academy Graduate - Cloud Architecting](https://www.credly.com/badges/8ec40407-e4b1-4f99-b2fa-8b72373e97d8/public_url) (Amazon Web Services, 2026)
+- [AWS Academy Graduate - Cloud Foundations](https://www.credly.com/badges/1a7bd4fd-38a9-4cb8-9e81-7621caa37b2b/public_url) (Amazon Web Services, 2026)
 
 ## Contact
 
